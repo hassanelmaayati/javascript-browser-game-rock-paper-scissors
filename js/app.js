@@ -13,11 +13,11 @@
 //    Include both player and computer selections in the message
 //    Clearly indicate who won
 
-//------------------done-------------- Constants 
-//-----------------done--------------- Variables 
-//------------------done------ Cached Element References 
-//-------------------------------- Functions 
-//----------------------------- Event Listeners 
+//--------------done---------------------- Constants 
+//--------------done---------------------- Variables 
+//--------------done------ Cached Element References 
+//--------------done---------------------- Functions 
+//--------------done---------------- Event Listeners 
 
 
 
